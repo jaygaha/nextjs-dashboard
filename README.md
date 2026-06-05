@@ -42,7 +42,19 @@ This repository covers all modules including:
 - Optimized loading and streaming
 - Custom configurations
 
+
+## Chapters
+
+1. [App Router](https://nextjs.org/learn/dashboard-app)
+    - [Chapter 1: Getting Started](https://nextjs.org/learn/dashboard-app/getting-started)
+    - [Chapter 2: CSS Styling](https://nextjs.org/learn/dashboard-app/css-styling)
+    - [Chapter 3: Optimizing Fonts and Images](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
+    - [Chapter 4: Creating Layouts and Pages](https://nextjs.org/learn/dashboard-app/creating-layouts-and-pages)
+    - [Chapter 5: Navigating Between Pages](https://nextjs.org/learn/dashboard-app/navigating-between-pages)
+    - [Chapter 6: Client Components](https://nextjs.org/learn/dashboard-app/client-components)
+    
+
+
 ## Screenshot
 
 ![Dashboard Screenshot](./public/hero-desktop.png)
-
