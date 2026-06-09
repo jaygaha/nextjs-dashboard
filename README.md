@@ -51,8 +51,11 @@ This repository covers all modules including:
     - [Chapter 3: Optimizing Fonts and Images](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images)
     - [Chapter 4: Creating Layouts and Pages](https://nextjs.org/learn/dashboard-app/creating-layouts-and-pages)
     - [Chapter 5: Navigating Between Pages](https://nextjs.org/learn/dashboard-app/navigating-between-pages)
-    - [Chapter 6: Client Components](https://nextjs.org/learn/dashboard-app/client-components)
-    
+    - [Chapter 6: Setting Up Your Database](https://nextjs.org/learn/dashboard-app/setting-up-your-database)
+    - [Chapter 7: Fetching Data](https://nextjs.org/learn/dashboard-app/fetching-data)
+    - [Chapter 8: Static and Dynamic Rendering](https://nextjs.org/learn/dashboard-app/static-and-dynamic-rendering)
+    - [Chapter 9: Streaming](https://nextjs.org/learn/dashboard-app/streaming)
+    - [Chapter 10: Adding Search and Pagination](https://nextjs.org/learn/dashboard-app/adding-search-and-pagination)
 
 
 ## Screenshot
