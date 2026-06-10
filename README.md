@@ -56,6 +56,12 @@ This repository covers all modules including:
     - [Chapter 8: Static and Dynamic Rendering](https://nextjs.org/learn/dashboard-app/static-and-dynamic-rendering)
     - [Chapter 9: Streaming](https://nextjs.org/learn/dashboard-app/streaming)
     - [Chapter 10: Adding Search and Pagination](https://nextjs.org/learn/dashboard-app/adding-search-and-pagination)
+    - [Chapter 11: Mutating Data](https://nextjs.org/learn/dashboard-app/mutating-data)
+    - [Chapter 12: Handling Errors](https://nextjs.org/learn/dashboard-app/error-handling)
+    - [Chapter 13: Improving Accessibility](https://nextjs.org/learn/dashboard-app/improving-accessibility)
+    - [Chapter 14: Adding Authentication](https://nextjs.org/learn/dashboard-app/adding-authentication)
+    - [Chapter 15: Adding Metadata](https://nextjs.org/learn/dashboard-app/adding-metadata)
+
 
 
 ## Screenshot
